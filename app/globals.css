@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: small global tuning */
+body {
+  @apply bg-gray-100 text-gray-900;
+}
